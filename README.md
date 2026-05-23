@@ -4,9 +4,9 @@ Scrape, clean, and analyze TikTok (`com.zhiliaoapp.musically`) user reviews from
 
 ## Live report (GitHub Pages)
 
-**[View the interactive report →](https://yechenjiang.github.io/tiktok-google-play-reviews/review.html)**
+**[View the interactive report →](https://yechen-gif.github.io/TikTok-Customer-Review-Analysis/review.html)**
 
-Hosted via [GitHub Pages](https://pages.github.com/) from this repository (`review.html` only on the remote).
+Hosted via [GitHub Pages](https://pages.github.com/) from [Yechen-gif/TikTok-Customer-Review-Analysis](https://github.com/Yechen-gif/TikTok-Customer-Review-Analysis) (`review.html` only on the remote).
 
 ## Requirements
 
